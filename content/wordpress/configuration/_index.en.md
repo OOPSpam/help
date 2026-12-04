@@ -95,7 +95,7 @@ The **Trusted Countries** setting allows you to designate specific countries who
 
 Contextual Detection uses AI to analyze form submissions based on your website's specific purpose. Instead of relying solely on generic spam patterns, it evaluates whether a submission is legitimate in the context of your business.
 
-**Enable Contextual Detection**: When enabled, standard spam detection is disabled and only contextual analysis is used.
+**Enable Contextual Detection**: When enabled, contextual analysis replaces the standard content model. IP, email and your other settings still apply.
 
 **Website Context**: Describe your business, what kind of messages you expect, and what you consider spam. This helps the AI understand what's legitimate for your specific use case.
 

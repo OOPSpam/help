@@ -75,7 +75,7 @@ Your site is probably behind a CDN or proxy such as Cloudflare or Sucuri, so the
 
 ## Why is Contextual Detection blocking or allowing the wrong messages?
 
-Contextual Detection judges the message text against your **Website Context** description, so it needs a message to work with. Use it only on forms with a required textarea field. Then make the context more specific: list the kinds of messages you expect and the kinds you consider spam, as in the [example on the Configuration page](../configuration/#contextual-detection). While Contextual Detection is on, standard spam detection is turned off.
+Contextual Detection judges the message text against your **Website Context** description, so it needs a message to work with. Use it only on forms with a required textarea field. Then make the context more specific: list the kinds of messages you expect and the kinds you consider spam, as in the [example on the Configuration page](../configuration/#contextual-detection). While Contextual Detection is on, it replaces the standard content model, but IP, email and your other settings still apply.
 
 ## How do I let a blocked visitor contact me another way?
 
