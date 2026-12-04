@@ -62,7 +62,7 @@ All options are optional. Leave a field empty to skip that filter.
 | **Spam threshold** | The score at which *Is it spam?* becomes yes. Default 3. Higher is less strict |
 | **Treat API errors as spam** | Off by default, so submissions go through if the check can't run. Turn on to block them instead |
 
-When **Context** is set, only the content is judged against it, and the score is either 0 or 6. The IP, email, VPN, data center, country and language options are not applied.
+When **Context** is set, the content is judged against it instead of by the standard content model. The IP, email, VPN, data center, country and language options still apply.
 
 ## Report spam / not spam (oopspam)
 
@@ -89,7 +89,6 @@ You no longer need to enter `[""]` in empty fields.
 | Error: "401: Invalid API key" | Copy the key again from the dashboard. |
 | Error: "429: Rate limit / quota exceeded" | You've used your monthly checks. Upgrade or wait for the reset. |
 | Visitor IP is empty | An ad blocker may be blocking detection. Make sure the Visitor IP element is on the form's page. |
-| VPN or country options are ignored | **Context** is set. Clear it to use standard detection. |
 | Real messages are flagged | Check **Reason** in the debugger, raise the threshold or adjust the filter, and report the message as not spam. |
 
 ## Next
