@@ -2,6 +2,7 @@
 title: "Zapier Spam Filter Integration"
 linkTitle: "Zapier"
 date: 2024-10-21T11:02:05+06:00
+lastmod: 2026-12-15T12:00:00+04:00
 weight: 2
 draft: false
 # search related keywords
@@ -9,29 +10,27 @@ keywords: ["zapier"]
 description: "Add an oopspam spam check step to your Zaps to filter spam form submissions before they reach your CRM, inbox or spreadsheet."
 ---
 
-### Connect oopspam to hundreds of other apps with Zapier
+### How do I filter form spam with Zapier and oopspam?
 
-[Zapier](https://zapier.com/apps/oopspam/integrations) lets you connect oopspam to 6,000+ other web services. Automated connections called Zaps, set up in minutes with no coding, can automate your day-to-day tasks and build workflows between apps that otherwise wouldn't be possible.
+Add oopspam's **Check for Spam** action to a Zap, between the step that receives a form submission and the step that sends it on. Check for Spam returns a spam score from 0 to 6 and a detailed report, so a Filter step can stop anything scoring 3 or higher before it reaches your CRM, inbox or spreadsheet.
 
-Each Zap has one or more **Triggers**, where your information comes from and which causes oopspam _Check for Spam_ **Action** in oopspam.
+A typical Zap looks like this:
 
-### Getting Started with Zapier
+1. **Trigger:** a new submission in your form app.
+2. **OOPSpam, Check for Spam:** checks the message, email address and IP address.
+3. **Filter:** continues only if the spam score is below 3.
+4. **Action:** adds the genuine entry to your CRM, sends an email or adds a spreadsheet row.
 
-Sign up for a free [Zapier](https://zapier.com/apps/oopspam/integrations) account, from there you can jump right in.
-
-<!-- To help you hit the ground running, here are some popular pre-made Zaps. -->
-<!-- <script src="https://zapier.com/zapbook/embed/widget.js?services=oopspam&container=true&limit=5,"></script> -->
+See [what you can do with oopspam and Zapier](https://zapier.com/apps/oopspam/integrations).
 
 ### How do I connect oopspam to Zapier?
 
-1. Log in to your [Zapier account](https://zapier.com/sign-up) or create a new account.
-2. Navigate to "My Apps" from the top menu bar.
-3. Now click on "Connect a new account..." and search for "oopspam"
-4. Use your credentials to connect your oopspam account to Zapier.
-5. Once that's done you can start creating an automation! Use a pre-made Zap or create your own with the Zap Editor. Creating a Zap requires no coding knowledge and you'll be walked step-by-step through the setup. 
-6. Need inspiration? See everything that's possible with [oopspam and Zapier](https://zapier.com/apps/oopspam/integrations).
+1. Log in to [Zapier](https://zapier.com/apps/oopspam/integrations) or create an account.
+2. Go to **App connections** and click **Create connection**.
+3. Search for **oopspam** (the app's name in Zapier) and paste your oopspam API key when Zapier asks for it. You'll find the key in your [oopspam dashboard](https://app.oopspam.com/). Zapier handles the login for every other app you connect.
+4. Build your Zap in the Zap editor and add the **Check for Spam** action.
 
-If you have any additional questions, you can open a ticket with Zapier Support from https://zapier.com/oopspam/get-help or contact oopspam support via contact@oopspam.com.
+Questions? Contact oopspam support at contact@oopspam.com.
 
 ### False positive and false negative reporting
 
