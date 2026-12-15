@@ -2,6 +2,7 @@
 title: "n8n Spam Filter Integration"
 linkTitle: "n8n"
 date: 2026-11-24T17:00:00+04:00
+lastmod: 2026-12-15T12:00:00+04:00
 weight: 4
 draft: false
 # search related keywords
@@ -16,6 +17,12 @@ The node has three actions:
 - **Check for Spam:** scores the content, email address and IP address of a submission. It also flags disposable emails, VPNs, proxies and blocked countries or languages.
 - **Check Domain Reputation:** checks whether a domain is listed on reputation blocklists.
 - **Report Misdetection:** reports a false positive or false negative back to oopspam.
+
+## Video walkthrough
+
+This video builds a contact form workflow that checks each submission with the oopspam node, logs spam and emails only genuine messages. For the written version, see [How to Add Spam Protection to n8n Forms](https://www.oopspam.com/blog/how-to-add-spam-protection-to-n8n-forms).
+
+{{< youtube id="DCVZKrrd6LI" title="How to Add Spam Protection to n8n Workflows" >}}
 
 ## How to set it up
 
