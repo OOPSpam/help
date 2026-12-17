@@ -1,26 +1,26 @@
 ---
-title: "oopspam WordPress Plugin: Install and Set Up"
+title: "Oopspam WordPress Plugin: Install and Set Up"
 linkTitle: "WordPress"
 date: 2026-07-30T11:02:05+06:00
 type : "docs"
 weight: 2
-description: "Install the oopspam Anti-Spam plugin for WordPress, see which form, membership and checkout plugins it protects, and get set up in minutes."
+description: "Install the Oopspam Anti-Spam plugin for WordPress, see which form, membership and checkout plugins it protects, and get set up in minutes."
 ---
 
 ## Introduction
 
-[The oopspam plugin for WordPress](https://wordpress.org/plugins/oopspam-anti-spam/) integrates with [the oopspam API](https://www.oopspam.com/docs/) to protect your website's comment system, registration, and major contact form builders from spam.
+[The Oopspam plugin for WordPress](https://wordpress.org/plugins/oopspam-anti-spam/) integrates with [the Oopspam API](https://www.oopspam.com/docs/) to protect your website's comment system, registration, and major contact form builders from spam.
 
-## How oopspam Protects Your Website
+## How Oopspam Protects Your Website
 
-When a visitor submits your contact or comment form, the oopspam plugin instantly springs into action:
+When a visitor submits your contact or comment form, the Oopspam plugin instantly springs into action:
 
 1. **Submission Analysis**: The plugin uses three key elements:
    - IP address
    - Email address
    - Message content
 
-2. **Spam Detection**: Using advanced algorithms, oopspam checks for patterns and characteristics typically associated with spam.
+2. **Spam Detection**: Using advanced algorithms, Oopspam checks for patterns and characteristics typically associated with spam.
 
 3. **Instant Decision**: If spam is detected, the plugin immediately:
    - Marks the submission as spam
@@ -30,11 +30,11 @@ When a visitor submits your contact or comment form, the oopspam plugin instantl
    - Shields your website from potential threats
    - Keeps your inbox clean and manageable
 
-By automating spam detection, oopspam allows you to focus on genuine messages and maintain a secure online presence.
+By automating spam detection, Oopspam allows you to focus on genuine messages and maintain a secure online presence.
 
 ### Supported Contact Form Builders
 
-The following contact form solutions are supported by the oopspam plugin:
+The following contact form solutions are supported by the Oopspam plugin:
 
 **Form Builders:**
 - Contact Form 7
@@ -87,7 +87,7 @@ See [the plugin description](https://wordpress.org/plugins/oopspam-anti-spam/) o
 
 ## Installation
 
-Installing the oopspam WordPress plugin is easy and can be done through your website's WordPress dashboard. Follow these steps to install the plugin on your website:
+Installing the Oopspam WordPress plugin is easy and can be done through your website's WordPress dashboard. Follow these steps to install the plugin on your website:
 
 {{% steps %}}
 
@@ -101,7 +101,7 @@ Go to the Plugins section and select "Add New".
 
 ### Step 3
 
-Search for "oopspam".
+Search for "Oopspam".
 
 ### Step 4
 
@@ -111,7 +111,7 @@ Click on the "Install Now" button and then "Activate".
 
 {{% /steps %}}
 
-After the plugin is installed and activated, you can enable spam protection for your contact forms under _OOPSpam Anti-Spam -> Settings_. 
+After the plugin is installed and activated, you can enable spam protection for your contact forms under _Oopspam Anti-Spam -> Settings_. 
 
 Be sure to check out the [Configuration](./configuration/) page for more information on different settings and how to configure the plugin.
 
@@ -119,7 +119,7 @@ Prefer a guided setup? The [Setup Wizard](./setup-wizard/) walks you through the
 
 ## Learn more
 
-- [oopspam for WordPress](https://www.oopspam.com/wordpress): features, supported plugins and pricing
+- [Oopspam for WordPress](https://www.oopspam.com/wordpress): features, supported plugins and pricing
 - [Best anti-spam plugins for WordPress](https://www.oopspam.com/blog/7-best-anti-spam-plugins-for-wordpress)
 - [Why legitimate form submissions get flagged as spam](https://www.oopspam.com/blog/why-legitimate-form-submissions-get-flagged-as-spam-and-how-to-reduce-false-positives)
 - [Protecting forms with rate limiting in WordPress](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam)
@@ -131,8 +131,8 @@ Prefer a guided setup? The [Setup Wizard](./setup-wizard/) walks you through the
 Dive right into the following section to get started:
 
 {{< cards cols="4">}}
-{{< card link="https://www.oopspam.com/docs/" title="oopspam API ↗" icon="code" subtitle="Integrate custom solutions with the oopspam API." >}}
-{{< card link="https://help.oopspam.com/wordpress/" title="WordPress" icon="table" subtitle="Comprehensive guide to the oopspam WordPress plugin." >}}
-{{< card link="https://help.oopspam.com/other-integrations/" title="Other integrations" icon="lightning-bolt" subtitle="Incorporate oopspam into Zapier, Make, or Bubble.io workflows." >}}
-{{< card link="https://help.oopspam.com/report/" title="Report" icon="microphone" subtitle="Train oopspam to adapt to your specific use case." >}}
+{{< card link="https://www.oopspam.com/docs/" title="Oopspam API ↗" icon="code" subtitle="Integrate custom solutions with the Oopspam API." >}}
+{{< card link="https://help.oopspam.com/wordpress/" title="WordPress" icon="table" subtitle="Comprehensive guide to the Oopspam WordPress plugin." >}}
+{{< card link="https://help.oopspam.com/other-integrations/" title="Other integrations" icon="lightning-bolt" subtitle="Incorporate Oopspam into Zapier, Make, or Bubble.io workflows." >}}
+{{< card link="https://help.oopspam.com/report/" title="Report" icon="microphone" subtitle="Train Oopspam to adapt to your specific use case." >}}
 {{< /cards >}}

@@ -7,10 +7,10 @@ weight: 5
 draft: false
 # search related keywords
 keywords: ["bubble"]
-description: "Install the oopspam plugin for Bubble.io to check form submissions for spam inside your Bubble app workflows."
+description: "Install the Oopspam plugin for Bubble.io to check form submissions for spam inside your Bubble app workflows."
 ---
 
-The [oopspam Bubble plugin](https://bubble.io/plugin/oopspam-spam-detection-1582908608700x936823858020745200) checks contact forms, sign-ups, orders, reviews, comments and any other user input for spam inside your Bubble workflows, without a CAPTCHA.
+The [Oopspam Bubble plugin](https://bubble.io/plugin/oopspam-spam-detection-1582908608700x936823858020745200) checks contact forms, sign-ups, orders, reviews, comments and any other user input for spam inside your Bubble workflows, without a CAPTCHA.
 
 For a full walkthrough with screenshots, see [Spam protection for Bubble.io](https://www.oopspam.com/blog/spam-protection-for-bubble.io).
 
@@ -18,14 +18,14 @@ For a full walkthrough with screenshots, see [Spam protection for Bubble.io](htt
 
 ## Setup
 
-1. Copy your API key from the [oopspam dashboard](https://app.oopspam.com/).
-2. In the Bubble editor, go to *Plugins* → *Add plugins*, search for **oopspam** and click *Install*.
-3. Open the installed plugin and paste your key into **oopspam API key**.
-4. In the *Design* tab, drag the **oopspam Visitor IP** element onto each page that has a form. It's invisible and detects the visitor's IP address and your app's domain.
-5. In your form's workflow, add *Plugins* → **Check for spam (oopspam)** and fill in the fields below.
-6. Add **Terminate this workflow** with the condition *Result of step X (Check for spam (oopspam))'s Is it spam? is yes*, then add your normal steps, such as *Send email*, after it.
+1. Copy your API key from the [Oopspam dashboard](https://app.oopspam.com/).
+2. In the Bubble editor, go to *Plugins* → *Add plugins*, search for **Oopspam** and click *Install*.
+3. Open the installed plugin and paste your key into **Oopspam API key**.
+4. In the *Design* tab, drag the **Oopspam Visitor IP** element onto each page that has a form. It's invisible and detects the visitor's IP address and your app's domain.
+5. In your form's workflow, add *Plugins* → **Check for spam (Oopspam)** and fill in the fields below.
+6. Add **Terminate this workflow** with the condition *Result of step X (Check for spam (Oopspam))'s Is it spam? is yes*, then add your normal steps, such as *Send email*, after it.
 
-## Check for spam (oopspam)
+## Check for spam (Oopspam)
 
 | Field | What to enter |
 |---|---|
@@ -58,13 +58,13 @@ All options are optional. Leave a field empty to skip that filter.
 | **Block disposable email** | Block temporary email addresses |
 | **Block VPN** | Block VPN, proxy and Tor IPs |
 | **Block data center IPs** | Block submissions from cloud providers |
-| **Log to oopspam dashboard** | Save each check in your oopspam dashboard |
+| **Log to Oopspam dashboard** | Save each check in your Oopspam dashboard |
 | **Spam threshold** | The score at which *Is it spam?* becomes yes. Default 3. Higher is less strict |
 | **Treat API errors as spam** | Off by default, so submissions go through if the check can't run. Turn on to block them instead |
 
 When **Context** is set, the content is judged against it instead of by the standard content model. The IP, email, VPN, data center, country and language options still apply.
 
-## Report spam / not spam (oopspam)
+## Report spam / not spam (Oopspam)
 
 Use this action to report detection mistakes. Pass the same content, email, Sender IP, domain and context as the original check, and set **Should be spam** to *yes* for spam that got through or *no* for a real message that was blocked. A common setup is a *Mark as spam* and *Not spam* button next to each submission on an admin page.
 
@@ -72,10 +72,10 @@ See also [the reporting documentation](/report/).
 
 ## Upgrading from the old version
 
-1. Go to *Plugins* → *oopspam* and upgrade the plugin.
-2. Paste your key into the new **oopspam API key** field.
-3. Add the **oopspam Visitor IP** element to each page with a form.
-4. Replace the old *Check for spam* step with **Check for spam (oopspam)**. Bubble's issue checker flags every step that still uses the old call.
+1. Go to *Plugins* → *Oopspam* and upgrade the plugin.
+2. Paste your key into the new **Oopspam API key** field.
+3. Add the **Oopspam Visitor IP** element to each page with a form.
+4. Replace the old *Check for spam* step with **Check for spam (Oopspam)**. Bubble's issue checker flags every step that still uses the old call.
 5. Change the terminate condition from *Score ≥ 3* to *Is it spam? is yes*.
 6. Optionally uninstall the IP Geo plugin. It's no longer needed.
 
@@ -96,8 +96,8 @@ You no longer need to enter `[""]` in empty fields.
 Dive right into the following section to get started:
 
 {{< cards cols="4">}}
-{{< card link="https://www.oopspam.com/docs/" title="oopspam API ↗" icon="code" subtitle="Integrate custom solutions with the oopspam API." >}}
-{{< card link="https://help.oopspam.com/wordpress/" title="WordPress" icon="table" subtitle="Comprehensive guide to the oopspam WordPress plugin." >}}
-{{< card link="https://help.oopspam.com/other-integrations/" title="Other integrations" icon="lightning-bolt" subtitle="Incorporate oopspam into Zapier, Make, n8n or Bubble.io workflows." >}}
-{{< card link="https://help.oopspam.com/report/" title="Report" icon="microphone" subtitle="Train oopspam to adapt to your specific use case." >}}
+{{< card link="https://www.oopspam.com/docs/" title="Oopspam API ↗" icon="code" subtitle="Integrate custom solutions with the Oopspam API." >}}
+{{< card link="https://help.oopspam.com/wordpress/" title="WordPress" icon="table" subtitle="Comprehensive guide to the Oopspam WordPress plugin." >}}
+{{< card link="https://help.oopspam.com/other-integrations/" title="Other integrations" icon="lightning-bolt" subtitle="Incorporate Oopspam into Zapier, Make, n8n or Bubble.io workflows." >}}
+{{< card link="https://help.oopspam.com/report/" title="Report" icon="microphone" subtitle="Train Oopspam to adapt to your specific use case." >}}
 {{< /cards >}}

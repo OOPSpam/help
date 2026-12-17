@@ -6,16 +6,16 @@ weight: 5
 draft: false
 type: "docs"
 keywords: ["woocommerce", "spam", "fraud", "card testing", "honeypot", "order blocking", "checkout"]
-description: "Stop fake orders, card testing and spam sign-ups in WooCommerce with oopspam: honeypot, origin checks, and blocking by order amount or billing address."
+description: "Stop fake orders, card testing and spam sign-ups in WooCommerce with Oopspam: honeypot, origin checks, and blocking by order amount or billing address."
 ---
 
-The oopspam plugin provides deep WooCommerce integration that goes beyond basic spam detection. In addition to protecting registration, login, and checkout forms with the oopspam API, it includes a comprehensive set of anti-fraud features to protect your store from automated attacks, card testing, and fraudulent orders.
+The Oopspam plugin provides deep WooCommerce integration that goes beyond basic spam detection. In addition to protecting registration, login, and checkout forms with the Oopspam API, it includes a comprehensive set of anti-fraud features to protect your store from automated attacks, card testing, and fraudulent orders.
 
-For an overview of what oopspam does for stores, see [oopspam for WooCommerce](https://www.oopspam.com/woocommerce).
+For an overview of what Oopspam does for stores, see [Oopspam for WooCommerce](https://www.oopspam.com/woocommerce).
 
 ## Supported Forms
 
-oopspam protects the following WooCommerce entry points:
+Oopspam protects the following WooCommerce entry points:
 
 - **Registration form** — Both standard and checkout registration
 - **Login form** — Prevents automated login attempts
@@ -27,7 +27,7 @@ oopspam protects the following WooCommerce entry points:
 
 ## Spam & Fraud Protection Features
 
-![oopspam WooCommerce settings](woo-setings.png)
+![Oopspam WooCommerce settings](woo-setings.png)
 
 
 ### Honeypot Protection
@@ -127,8 +127,8 @@ Guide: [How we blocked 450,000 card testing attempts in one week](https://www.oo
 
 From the WooCommerce Edit Order screen, you can manually block or unblock orders:
 
-- **Block as Spam (oopspam)**: Reports the order to oopspam, adds the customer's email and IP to your manual moderation block lists, and marks the order as blocked
-- **Undo Block (oopspam)**: Reverses the block — removes from block lists and adds to allow lists
+- **Block as Spam (Oopspam)**: Reports the order to Oopspam, adds the customer's email and IP to your manual moderation block lists, and marks the order as blocked
+- **Undo Block (Oopspam)**: Reverses the block — removes from block lists and adds to allow lists
 
 ### Bulk Actions
 
@@ -136,8 +136,8 @@ From the WooCommerce Edit Order screen, you can manually block or unblock orders
 
 On the Orders list screen, you can apply these actions to multiple orders at once:
 
-- **Block as Spam (oopspam)** — Bulk block selected orders
-- **Undo Block (oopspam)** — Bulk undo block selected orders
+- **Block as Spam (Oopspam)** — Bulk block selected orders
+- **Undo Block (Oopspam)** — Bulk undo block selected orders
 
 ---
 

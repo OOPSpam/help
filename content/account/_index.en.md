@@ -7,7 +7,7 @@ icon: "ti-user"
 type : "docs"
 faq: true
 weight: 5
-description: "Find or rotate your oopspam API key, upgrade, downgrade or cancel your plan, update billing details, download invoices and add a VAT number."
+description: "Find or rotate your Oopspam API key, upgrade, downgrade or cancel your plan, update billing details, download invoices and add a VAT number."
 ---
 
 ## Where is my API Key?
@@ -18,7 +18,7 @@ You can find your API key in the top right corner of the dashboard's main page, 
 
 ## How do I rotate my API key?
 
-You can now rotate your oopspam API key yourself — no need to contact support.
+You can now rotate your Oopspam API key yourself — no need to contact support.
 
 **Where to find it:** Account Settings → API Key (or go directly to [https://app.oopspam.com/Identity/Account/Manage/ApiKey](https://app.oopspam.com/Identity/Account/Manage/ApiKey)).
 
@@ -92,8 +92,8 @@ A few things to keep in mind:
 Dive right into the following section to get started:
 
 {{< cards cols="4">}}
-{{< card link="https://www.oopspam.com/docs/" title="oopspam API ↗" icon="code" subtitle="Integrate custom solutions with the oopspam API." >}}
-{{< card link="https://help.oopspam.com/wordpress/" title="WordPress" icon="table" subtitle="Comprehensive guide to the oopspam WordPress plugin." >}}
-{{< card link="https://help.oopspam.com/other-integrations/" title="Other integrations" icon="lightning-bolt" subtitle="Incorporate oopspam into Zapier, Make, or Bubble.io workflows." >}}
-{{< card link="https://help.oopspam.com/report/" title="Report" icon="microphone" subtitle="Train oopspam to adapt to your specific use case." >}}
+{{< card link="https://www.oopspam.com/docs/" title="Oopspam API ↗" icon="code" subtitle="Integrate custom solutions with the Oopspam API." >}}
+{{< card link="https://help.oopspam.com/wordpress/" title="WordPress" icon="table" subtitle="Comprehensive guide to the Oopspam WordPress plugin." >}}
+{{< card link="https://help.oopspam.com/other-integrations/" title="Other integrations" icon="lightning-bolt" subtitle="Incorporate Oopspam into Zapier, Make, or Bubble.io workflows." >}}
+{{< card link="https://help.oopspam.com/report/" title="Report" icon="microphone" subtitle="Train Oopspam to adapt to your specific use case." >}}
 {{< /cards >}}
