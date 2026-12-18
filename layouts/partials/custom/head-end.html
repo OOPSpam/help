@@ -15,11 +15,11 @@
     "inLanguage" "en"
     "author" $org
     "publisher" $org
-    "isPartOf" (dict "@type" "WebSite" "name" "oopspam Help" "url" site.BaseURL)
+    "isPartOf" (dict "@type" "WebSite" "name" "Oopspam Help" "url" site.BaseURL)
     "about" (dict "@id" "https://www.oopspam.com/#software")
 -}}
 {{- with .Lastmod -}}{{- $article = merge $article (dict "dateModified" (.Format "2006-01-02T15:04:05Z07:00")) -}}{{- end -}}
-{{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "oopspam Help" "item" site.BaseURL) -}}
+{{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Oopspam Help" "item" site.BaseURL) -}}
 {{- $pos := 1 -}}
 {{- range .Ancestors.Reverse -}}
   {{- if not .IsHome -}}

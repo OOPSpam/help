@@ -1,5 +1,5 @@
 # Hugo configuration file
-title: oopspam Support Center & Knowledge base
+title: Oopspam Support Center & Knowledge base
 
 # SEO (6 Oct 2026): serve robots.txt (layouts/robots.txt), take each page's "last updated" date
 # from git history, and skip the empty /categories/ and /tags/ pages (they were in the sitemap).
@@ -42,7 +42,7 @@ menu:
     - name: Documentation
       pageRef: /
       weight: 1
-    - name: oopspam ↗
+    - name: Oopspam ↗
       url: "https://www.oopspam.com"
       weight: 2
     - name: Search
@@ -61,13 +61,13 @@ menu:
         icon: x-twitter
 
 params:
-  # Page titles read "<page title> | oopspam Help" (see layouts/partials/head.html)
-  titleSuffix: "oopspam Help"
+  # Page titles read "<page title> | Oopspam Help" (see layouts/partials/head.html)
+  titleSuffix: "Oopspam Help"
   # Show "Last updated on <date>" at the bottom of each page
   displayUpdatedDate: true
   images:
     - "/oopspam-knowledgebase-meta.png"
-  description: "Protect your website from spam with oopspam's API & WordPress plugin. Includes integrations with Make, Zapier, Bubble.io, plus setup guides & privacy settings."
+  description: "Protect your website from spam with Oopspam's API & WordPress plugin. Includes integrations with Make, Zapier, Bubble.io, plus setup guides & privacy settings."
 
   navbar:
     displayTitle: false
